@@ -176,7 +176,7 @@ function CalendarPanel({
           />
         </div>
         <div className="field field-inline">
-          <label htmlFor="calendar-plant">Растение</label>
+          <label htmlFor="calendar-plant">Фильтр по растению</label>
           <select
             id="calendar-plant"
             value={filterPlantId === '' ? '' : String(filterPlantId)}
